@@ -24,7 +24,11 @@ icon = os.path.join(ASSETS, "icon.ico")
 bg_img = os.path.join(ASSETS, "bg.jpg")
 splash_img = os.path.join(ASSETS, "splash.png")
 
-app.iconbitmap(icon)
+if os.path.exists(icon):
+    try:
+        app.iconbitmap(icon)
+    except:
+        pass
 
 # ---------------- DATABASE ---------------- #
 
