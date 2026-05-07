@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="glass-card">
+
+            <h1>🤖 AI Resume Analyzer</h1>
+
+            <p>
+                Upload your resume and get ATS score instantly
+            </p>
+
+            <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+                <input type="file" name="resume" required>
+
+                <button type="submit">
+                    Analyze Resume
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

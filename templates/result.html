@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Result</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="glass-card">
+
+            <h1>📊 Resume Analysis</h1>
+
+            <div class="score-circle">
+                {{ score }}%
+            </div>
+
+            <h2>✅ Found Skills</h2>
+
+            <ul>
+                {% for skill in found %}
+                    <li>{{ skill }}</li>
+                {% endfor %}
+            </ul>
+
+            <h2>❌ Missing Skills</h2>
+
+            <ul>
+                {% for skill in missing %}
+                    <li>{{ skill }}</li>
+                {% endfor %}
+            </ul>
+
+            <a href="/">
+                <button>
+                    Analyze Another Resume
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
